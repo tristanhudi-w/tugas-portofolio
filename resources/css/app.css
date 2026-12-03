@@ -1,0 +1,50 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+@theme {
+    --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+    /* Tristan Signature Network & Telecom Palette: Deep Navy, Royal Blue, Sky Cyan & Crisp Slate */
+    --color-navy-deep: #0B1329;
+    --color-navy: #0F172A;
+    --color-navy-surface: #1E293B;
+    --color-royal: #2563EB;
+    --color-royal-hover: #1D4ED8;
+    --color-sky-accent: #38BDF8;
+    --color-sky-soft: #60A5FA;
+    --color-canvas: #F8FAFC;
+    --color-card: #FFFFFF;
+    --color-line: #E2E8F0;
+    --color-ink: #0F172A;
+    --color-muted: #64748B;
+
+    --shadow-card: 0 4px 16px -4px rgba(15, 23, 42, 0.06);
+    --shadow-card-hover: 0 16px 32px -8px rgba(15, 23, 42, 0.14);
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+}
+
+.network-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    box-shadow: var(--shadow-card);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.network-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-card-hover);
+    border-color: #CBD5E1;
+}
+
+::selection {
+    background-color: #DBEAFE;
+    color: #1E3A8A;
+}
